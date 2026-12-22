@@ -1,7 +1,7 @@
 {
   "schema_version": "v1",
   "site_slug": "kiezgarten-kaffee",
-  "operation": "create",
+  "operation": "modify",
   "category": "Coffee Shop",
   "language": "en",
   "business_name": "Kiezgarten Kaffee",
@@ -54,7 +54,7 @@
     {
       "id": "menu",
       "heading": "Sample Menu Selections",
-      "purpose": "Display a curated selection of coffee and pastries without specific pricing.",
+      "purpose": "Display a curated selection of coffee and pastries. Include the Spiced Orange Mocha for 5.20 €.",
       "required_keywords": [
         "Espresso",
         "Pour-over",
@@ -64,7 +64,7 @@
     {
       "id": "location",
       "heading": "Find Us in Berlin-Kreuzberg",
-      "purpose": "Describe the neighborhood location without providing a specific street address.",
+      "purpose": "Describe the neighborhood location and show opening hours: every day from 9 to 18.",
       "required_keywords": [
         "Berlin-Kreuzberg",
         "Neighborhood"

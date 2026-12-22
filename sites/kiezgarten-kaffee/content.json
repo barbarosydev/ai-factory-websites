@@ -44,6 +44,11 @@
           "name": "Morning Pastries",
           "description": "Flaky cardamom knots, seasonal fruit galettes, and warm sourdough Pastries delivered fresh each morning.",
           "price": ""
+        },
+        {
+          "name": "Spiced Orange Mocha",
+          "description": "A seasonal winter treat for 5.20 €",
+          "price": "5.20 €"
         }
       ],
       "rows": [],
@@ -55,7 +60,7 @@
       "id": "location",
       "paragraphs": [
         "Tucked behind a quiet leafy courtyard in the vibrant heart of Berlin-Kreuzberg, Kiezgarten Kaffee is a favorite neighborhood meeting place. Follow the scent of freshly ground espresso off the main avenue and settle beneath the chestnut trees.",
-        "Walk-ins welcome daily — plenty of shaded garden seating and quiet indoor tables."
+        "Open every day from 9 to 18 — plenty of shaded garden seating and quiet indoor tables."
       ],
       "items": [],
       "rows": [],
