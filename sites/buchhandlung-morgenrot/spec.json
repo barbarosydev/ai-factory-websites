@@ -3,19 +3,18 @@
   "site_slug": "buchhandlung-morgenrot",
   "operation": "modify",
   "category": "Local Store",
-  "page_title": "Buchhandlung Morgenrot — Literary Fiction \u0026 Author Readings in Neukölln",
+  "language": "en",
+  "business_name": "Buchhandlung Morgenrot",
+  "page_title": "Buchhandlung Morgenrot — Literary Fiction & Author Readings in Neukölln",
   "tagline": "Independent neighborhood bookshop specializing in literary fiction, translated essays, and weekend author readings.",
   "theme": {
     "primary_color": "#1F2421",
     "background_color": "#F8F4EC",
     "accent_color": "#B85D3B",
-    "font_pairing": "Lora, serif + Open Sans, sans-serif"
+    "heading_font": "serif",
+    "icon": "book"
   },
   "navigation": [
-    {
-      "label": "Home",
-      "href": "#hero"
-    },
     {
       "label": "Curated Shelves",
       "href": "#curated-shelves"
@@ -37,11 +36,6 @@
       "required_keywords": [
         "Literary Fiction",
         "Neukölln"
-      ],
-      "required_elements": [
-        "h1",
-        "p",
-        "a"
       ]
     },
     {
@@ -51,11 +45,6 @@
       "required_keywords": [
         "Curated Shelves",
         "Translated Essays"
-      ],
-      "required_elements": [
-        "h2",
-        "p",
-        "ul"
       ]
     },
     {
@@ -66,11 +55,6 @@
         "Author Readings",
         "Evening Events",
         "Translation Circle"
-      ],
-      "required_elements": [
-        "h2",
-        "p",
-        "ul"
       ]
     },
     {
@@ -80,11 +64,6 @@
       "required_keywords": [
         "Weserstraße 48",
         "Opening Hours"
-      ],
-      "required_elements": [
-        "h2",
-        "p",
-        "address"
       ]
     }
   ],

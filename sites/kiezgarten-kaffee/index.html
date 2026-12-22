@@ -3,117 +3,103 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Kiezgarten Kaffee — a peaceful urban garden oasis for specialty coffee and community in Berlin-Kreuzberg.">
+  <meta name="description" content="A peaceful urban garden oasis for specialty coffee and community in Berlin-Kreuzberg.">
   <title>Kiezgarten Kaffee — Specialty Coffee &amp; Urban Garden Vibes</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233E4C3B'/%3E%3Cpath d='M16 7c5 4 7 9 5 15-6 1-11-2-11-8 0-4 3-6 6-7z' fill='%23D4A373'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='8' fill='%237F6245'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
-    <div class="container header-content">
-      <a class="logo" href="#hero">
-        <svg viewBox="0 0 28 28" width="24" height="24" aria-hidden="true">
-          <rect width="28" height="28" rx="7" fill="#D4A373" />
-          <path d="M14 6c4.5 3.6 6.2 8 4.4 13.5-5.2.9-9.5-1.8-9.5-7 0-3.4 2.4-5.4 5.1-6.5z" fill="#2A3528" />
-        </svg>
-        <span>Kiezgarten Kaffee</span>
-      </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Menu</button>
-      <nav id="nav-menu" class="nav-menu" aria-label="Primary navigation">
-        <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#menu">Menu</a></li>
-          <li><a href="#location">Location</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
+    <div class="container">
+      <a class="brand" href="#hero">Kiezgarten Kaffee</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#location">Location</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
-
-  <main id="main">
+  <main id="main-content" tabindex="-1">
     <section id="hero" class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">Berlin-Kreuzberg · Urban Garden Roastery</p>
+      <div class="container">
+        <div>
           <h1>Kiezgarten Kaffee</h1>
-          <p class="tagline">A peaceful urban garden oasis for specialty coffee and community in Berlin-Kreuzberg.</p>
-          <p class="hero-sub">Welcome to Kiezgarten Kaffee, where the aroma of freshly roasted single-origin beans meets the quiet greenery of a leafy courtyard garden.</p>
-          <div class="cta-row">
-            <a href="#about" class="cta-button">Discover Our Story</a>
-            <a href="#menu" class="cta-button ghost">Sample Menu</a>
-          </div>
+          <p>A peaceful urban garden oasis for specialty coffee and community in Berlin-Kreuzberg.</p>
+<p>Welcome to Kiezgarten Kaffee, where the aroma of freshly roasted single-origin beans meets the quiet greenery of a leafy courtyard garden.</p>
+
+          <a class="button" href="#about">About</a>
+          <a class="button secondary" href="#contact">Contact</a>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <svg viewBox="0 0 360 250" width="360" height="250" focusable="false">
-            <rect x="8" y="8" width="344" height="234" rx="20" fill="#2F3B2D" stroke="#6E8269" stroke-width="2" />
-            <circle cx="110" cy="128" r="56" fill="#4D6149" />
-            <path d="M110 72c22 22 30 50 18 82-26 4-50-12-50-38 0-20 14-35 32-44z" fill="#D4A373" />
-            <rect x="194" y="72" width="112" height="106" rx="14" fill="#F9F7F2" />
-            <circle cx="250" cy="116" r="24" fill="#3E4C3B" />
-            <circle cx="250" cy="116" r="14" fill="#D4A373" />
-            <rect x="218" y="152" width="64" height="10" rx="5" fill="#3E4C3B" />
-          </svg>
-        </div>
+        <div class="hero-art" aria-hidden="true"><!-- @license lucide-static v1.95.0 - ISC -->
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11 20a10 10 0 0 0 10-10 25.9 25.9 0 0 0-1.04-7.281 1 1 0 0 0-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0 0 11 20" />
+  <path d="M2 21a5 5 0 0 1 2.911-4.544C7.613 15.212 8.351 15.24 11 13" />
+</svg></div>
       </div>
     </section>
-
-    <section id="about" class="section about">
-      <div class="container narrow">
+    <section id="about">
+      <div class="container">
         <h2>Our Story: Roots and Roasts</h2>
         <p>Kiezgarten Kaffee was born from a passion for sustainable living and exceptional taste. More than just a neighborhood cafe, we combine thoughtful specialty coffee roasting with an inviting urban garden courtyard that slows down the pace of the city.</p>
-        <p>Every cup reflects direct partnerships with small-lot farmers, seasonal baking from local artisans, and a welcoming green sanctuary shared by neighbors all year round.</p>
+<p>Every cup reflects direct partnerships with small-lot farmers, seasonal baking from local artisans, and a welcoming green sanctuary shared by neighbors all year round.</p>
+
       </div>
     </section>
-
-    <section id="menu" class="section section-alt menu">
+    <section id="menu">
       <div class="container">
         <h2>Sample Menu Selections</h2>
-        <p class="section-intro">From meticulously brewed single-origin beans to warm morning bakes, our counter rotates with the seasons.</p>
-        <ul class="menu-grid">
-          <li class="menu-card">
-            <h3>Espresso &amp; Classics</h3>
-            <p>Dialed-in single-origin Espresso shots, velvety flat whites, and smooth oat cortados pulled to order.</p>
-          </li>
-          <li class="menu-card">
-            <h3>Hand-Brewed Pour-over</h3>
-            <p>Washed Ethiopian and natural Colombian Pour-over filter brews highlighting floral and stone-fruit notes.</p>
-          </li>
-          <li class="menu-card">
-            <h3>Morning Pastries</h3>
-            <p>Flaky cardamom knots, seasonal fruit galettes, and warm sourdough Pastries delivered fresh each morning.</p>
-          </li>
-        </ul>
+        <p>From meticulously brewed single-origin beans to warm morning bakes, our counter rotates with the seasons.</p>
+<div class="grid">
+  <div class="card">
+    <h3>Espresso &amp; Classics</h3>
+    <p>Dialed-in single-origin Espresso shots, velvety flat whites, and smooth oat cortados pulled to order.</p>
+  </div>
+  <div class="card">
+    <h3>Hand-Brewed Pour-over</h3>
+    <p>Washed Ethiopian and natural Colombian Pour-over filter brews highlighting floral and stone-fruit notes.</p>
+  </div>
+  <div class="card">
+    <h3>Morning Pastries</h3>
+    <p>Flaky cardamom knots, seasonal fruit galettes, and warm sourdough Pastries delivered fresh each morning.</p>
+  </div>
+</div>
+
       </div>
     </section>
-
-    <section id="location" class="section location">
-      <div class="container narrow">
+    <section id="location">
+      <div class="container">
         <h2>Find Us in Berlin-Kreuzberg</h2>
         <p>Tucked behind a quiet leafy courtyard in the vibrant heart of Berlin-Kreuzberg, Kiezgarten Kaffee is a favorite neighborhood meeting place. Follow the scent of freshly ground espresso off the main avenue and settle beneath the chestnut trees.</p>
-        <p class="note">Walk-ins welcome daily — plenty of shaded garden seating and quiet indoor tables.</p>
+<p>Walk-ins welcome daily — plenty of shaded garden seating and quiet indoor tables.</p>
+
       </div>
     </section>
-
-    <section id="contact" class="section section-alt contact">
-      <div class="container narrow">
+    <section id="contact">
+      <div class="container">
         <h2>Join the Community</h2>
         <p>Whether you are a local neighbor, a traveling coffee enthusiast, or planning a small garden gathering, we invite you to get in touch and be part of our Community.</p>
-        <div class="cta-row">
-          <a href="mailto:info@kiezgartenkaffee.example" class="cta-button">Email Us</a>
-          <a href="tel:+491701234567" class="cta-button secondary">Call Us</a>
-        </div>
+<p><a href="tel:+491701234567">+49 170 1234567</a></p>
+<p><a href="mailto:info@kiezgartenkaffee.example">info@kiezgartenkaffee.example</a></p>
+
       </div>
     </section>
   </main>
-
   <footer class="site-footer">
-    <div class="container">
-      <p>&copy; 2026 Kiezgarten Kaffee · Berlin-Kreuzberg</p>
-    </div>
+    <div class="container">© 2026 Kiezgarten Kaffee · Berlin-Kreuzberg</div>
   </footer>
-
-  <script src="script.js" defer></script>
 </body>
 </html>

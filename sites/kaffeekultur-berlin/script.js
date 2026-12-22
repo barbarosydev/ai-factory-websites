@@ -1,25 +1,19 @@
+// Opens and closes the menu on small screens. Without this script the menu is always visible.
+document.documentElement.classList.add('js');
+
 const toggle = document.querySelector('.nav-toggle');
-const nav = document.querySelector('#site-nav');
+const nav = document.querySelector('.site-nav');
 
-if (toggle && nav) {
-  const closeNav = () => {
-    nav.classList.remove('is-open');
-    toggle.setAttribute('aria-expanded', 'false');
-  };
-
-  toggle.addEventListener('click', () => {
-    const open = nav.classList.toggle('is-open');
-    toggle.setAttribute('aria-expanded', String(open));
-  });
-
-  nav.querySelectorAll('a').forEach((link) => {
-    link.addEventListener('click', closeNav);
-  });
-
-  document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && nav.classList.contains('is-open')) {
-      closeNav();
-      toggle.focus();
-    }
-  });
+function setOpen(open) {
+  nav.classList.toggle('open', open);
+  toggle.setAttribute('aria-expanded', String(open));
 }
+
+toggle.addEventListener('click', () => setOpen(!nav.classList.contains('open')));
+nav.addEventListener('click', () => setOpen(false));
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && nav.classList.contains('open')) {
+    setOpen(false);
+    toggle.focus();
+  }
+});

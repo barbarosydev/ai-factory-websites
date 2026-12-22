@@ -3,13 +3,16 @@
   "site_slug": "konditorei-flora-berlin",
   "operation": "modify",
   "category": "Bakery",
-  "page_title": "Konditorei Flora Berlin — Vegan Patisserie \u0026 Bakery",
+  "language": "en",
+  "business_name": "Konditorei Flora Berlin",
+  "page_title": "Konditorei Flora Berlin — Vegan Patisserie & Bakery",
   "tagline": "Artisanal plant-based pastries and sourdough bread in the heart of Prenzlauer Berg.",
   "theme": {
     "primary_color": "#8A9A5B",
     "background_color": "#FAF9F6",
     "accent_color": "#D4A373",
-    "font_pairing": "Playfair Display, serif + system-ui, sans-serif"
+    "heading_font": "serif",
+    "icon": "bread"
   },
   "navigation": [
     {
@@ -41,11 +44,6 @@
       "required_keywords": [
         "Konditorei Flora",
         "Prenzlauer Berg"
-      ],
-      "required_elements": [
-        "h1",
-        "p",
-        "a"
       ]
     },
     {
@@ -55,25 +53,16 @@
       "required_keywords": [
         "Plant-based",
         "Patisserie"
-      ],
-      "required_elements": [
-        "h2",
-        "p"
       ]
     },
     {
       "id": "menu",
-      "heading": "Signature Pastries \u0026 Sourdough",
+      "heading": "Signature Pastries & Sourdough",
       "purpose": "Showcase the selection of sourdough breads, signature vegan pastries, and seasonal winter treats.",
       "required_keywords": [
         "Sourdough",
         "Pastries",
         "Winter Pastries"
-      ],
-      "required_elements": [
-        "h2",
-        "ul",
-        "p"
       ]
     },
     {
@@ -83,10 +72,6 @@
       "required_keywords": [
         "Tue–Sun",
         "08:00–18:00"
-      ],
-      "required_elements": [
-        "h2",
-        "p"
       ]
     },
     {
@@ -96,10 +81,6 @@
       "required_keywords": [
         "Kollwitzstraße 18",
         "Prenzlauer Berg"
-      ],
-      "required_elements": [
-        "h2",
-        "p"
       ]
     },
     {
@@ -108,10 +89,6 @@
       "purpose": "Provide contact information including phone number.",
       "required_keywords": [
         "+49 30 5550192"
-      ],
-      "required_elements": [
-        "h2",
-        "p"
       ]
     }
   ],

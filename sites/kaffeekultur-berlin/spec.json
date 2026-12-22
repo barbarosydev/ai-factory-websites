@@ -3,13 +3,16 @@
   "site_slug": "kaffeekultur-berlin",
   "operation": "modify",
   "category": "Coffee Shop",
+  "language": "en",
+  "business_name": "Kaffeekultur Berlin",
   "page_title": "Kaffeekultur Berlin — Specialty Coffee in Kreuzberg",
   "tagline": "Small-batch roasted specialty coffee and artisanal pastries in the heart of Berlin-Kreuzberg.",
   "theme": {
     "primary_color": "#2C1A12",
     "background_color": "#FAF6F0",
     "accent_color": "#2D6A4F",
-    "font_pairing": "Georgia, serif + system-ui, sans-serif"
+    "heading_font": "serif",
+    "icon": "coffee"
   },
   "navigation": [
     {
@@ -29,12 +32,12 @@
       "href": "#location"
     },
     {
-      "label": "Contact",
-      "href": "#contact"
-    },
-    {
       "label": "Events",
       "href": "#events"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
     }
   ],
   "sections": [
@@ -45,11 +48,6 @@
       "required_keywords": [
         "Kaffeekultur Berlin",
         "Kreuzberg"
-      ],
-      "required_elements": [
-        "h1",
-        "p",
-        "a"
       ]
     },
     {
@@ -59,24 +57,16 @@
       "required_keywords": [
         "Roastery",
         "Direct Trade"
-      ],
-      "required_elements": [
-        "h2",
-        "p"
       ]
     },
     {
       "id": "menu",
-      "heading": "Signature Drinks \u0026 Pastries",
+      "heading": "Signature Drinks & Pastries",
       "purpose": "Highlight espresso classics, pour-over filters, and fresh daily pastries.",
       "required_keywords": [
         "Espresso",
         "Flat White",
         "Cardamom Bun"
-      ],
-      "required_elements": [
-        "h2",
-        "ul"
       ]
     },
     {
@@ -86,10 +76,6 @@
       "required_keywords": [
         "Mon–Fri",
         "Sat–Sun"
-      ],
-      "required_elements": [
-        "h2",
-        "p"
       ]
     },
     {
@@ -99,28 +85,11 @@
       "required_keywords": [
         "Oranienstraße 42",
         "Berlin"
-      ],
-      "required_elements": [
-        "h2",
-        "p"
-      ]
-    },
-    {
-      "id": "contact",
-      "heading": "Get in Touch",
-      "purpose": "Provide contact details and email for inquiries.",
-      "required_keywords": [
-        "hallo@kaffeekultur-berlin.example"
-      ],
-      "required_elements": [
-        "h2",
-        "p",
-        "a"
       ]
     },
     {
       "id": "events",
-      "heading": "Events \u0026 Workshops",
+      "heading": "Events & Workshops",
       "purpose": "Promote the weekly Friday evening jazz and latte art tasting nights, and the Saturday Coffee Cupping Workshop (11:00–12:30, 15 EUR per guest). Reservations can be made at hello@kaffeekultur.example.",
       "required_keywords": [
         "Friday",
@@ -129,10 +98,14 @@
         "Saturday",
         "Cupping Workshop",
         "hello@kaffeekultur.example"
-      ],
-      "required_elements": [
-        "h2",
-        "p"
+      ]
+    },
+    {
+      "id": "contact",
+      "heading": "Get in Touch",
+      "purpose": "Provide contact details and email for inquiries.",
+      "required_keywords": [
+        "hallo@kaffeekultur-berlin.example"
       ]
     }
   ],
