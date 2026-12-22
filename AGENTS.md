@@ -5,7 +5,7 @@ Static single-page websites generated, verified, and maintained by the local AI 
 ## Architecture
 
 - Monorepo of independent static websites under `sites/<site-slug>/`.
-- Every generated website uses plain semantic HTML5, modern CSS, and optional vanilla ES6 JavaScript (`index.html`, `styles.css`, optional `script.js`, `spec.json`, `evidence/desktop.png`, `evidence/mobile.png`).
+- Every generated website uses plain semantic HTML5, modern CSS, and optional vanilla ES6 JavaScript (`index.html`, `styles.css`, optional `script.js`, `spec.json`, `content.json` (the texts a change starts from), `evidence/desktop.png`, `evidence/mobile.png`).
 - Shared root tooling only: `@playwright/test` and `@axe-core/playwright` are pinned once in root `package.json`. Individual sites under `sites/` never contain their own `package.json` or `node_modules/`.
 - GitHub Issues (`.github/ISSUE_TEMPLATE/`) and `factory:*` labels are the customer intake and human-in-the-loop interface.
 - `ai-factory` works exclusively in isolated git worktrees (`.worktrees/issue-<N>/` on branch `factory/issue-<N>`), never directly on `main`.
