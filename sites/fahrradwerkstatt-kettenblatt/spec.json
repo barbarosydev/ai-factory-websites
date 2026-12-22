@@ -1,0 +1,76 @@
+{
+  "schema_version": "v1",
+  "site_slug": "fahrradwerkstatt-kettenblatt",
+  "operation": "create",
+  "category": "Local Store",
+  "language": "de",
+  "business_name": "Fahrradwerkstatt Kettenblatt",
+  "page_title": "Fahrradwerkstatt Kettenblatt — Fahrradreparatur in Hamburg-Ottensen",
+  "tagline": "Professionelle Fahrradreparaturen und Wartung in Hamburg-Ottensen.",
+  "theme": {
+    "primary_color": "#1E293B",
+    "background_color": "#F8FAFC",
+    "accent_color": "#3B82F6",
+    "heading_font": "sans-serif",
+    "icon": "tools"
+  },
+  "navigation": [
+    {
+      "label": "Leistungen",
+      "href": "#services"
+    },
+    {
+      "label": "Preise",
+      "href": "#preise"
+    },
+    {
+      "label": "Öffnungszeiten",
+      "href": "#zeiten"
+    },
+    {
+      "label": "Kontakt",
+      "href": "#kontakt"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hero",
+      "heading": "Fahrradwerkstatt Kettenblatt",
+      "purpose": "Show the business name and location in Hamburg-Ottensen. Lead to the services section.",
+      "required_keywords": [
+        "Fahrradwerkstatt Kettenblatt"
+      ]
+    },
+    {
+      "id": "services",
+      "heading": "Unsere Leistungen",
+      "purpose": "Tell what we repair: Inspektion, Reifenwechsel, and Bremsen einstellen.",
+      "required_keywords": [
+        "Inspektion",
+        "Reifenwechsel",
+        "Bremsen einstellen"
+      ]
+    },
+    {
+      "id": "preise",
+      "heading": "Preise",
+      "purpose": "Show the prices: Inspektion 69 €, Reifenwechsel 15 €, Bremsen einstellen 20 €.",
+      "required_keywords": []
+    },
+    {
+      "id": "zeiten",
+      "heading": "Öffnungszeiten",
+      "purpose": "Show the opening hours: Montag bis Freitag 10 bis 18 Uhr, Samstag 10 bis 14 Uhr.",
+      "required_keywords": []
+    },
+    {
+      "id": "kontakt",
+      "heading": "Kontakt",
+      "purpose": "Show the address Bahrenfelder Straäe 140, 22765 Hamburg and the phone number 040 555 0177.",
+      "required_keywords": [
+        "040 555 0177"
+      ]
+    }
+  ],
+  "footer_text": "© Fahrradwerkstatt Kettenblatt"
+}

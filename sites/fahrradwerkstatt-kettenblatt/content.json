@@ -1,0 +1,94 @@
+{
+  "sections": [
+    {
+      "id": "hero",
+      "paragraphs": [
+        "Fahrradwerkstatt Kettenblatt ist Ihre lokale Anlaufstelle für professionelle Fahrradreparaturen in Hamburg-Ottensen.",
+        "Wir sorgen dafür, dass Ihr Rad immer perfekt funktioniert."
+      ],
+      "items": [],
+      "rows": [],
+      "address": "",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "id": "services",
+      "paragraphs": [],
+      "items": [
+        {
+          "name": "Inspektion",
+          "description": "Wir führen eine gründliche Inspektion durch, um alle Komponenten Ihres Fahrrads zu überprüfen.",
+          "price": ""
+        },
+        {
+          "name": "Reifenwechsel",
+          "description": "Wir tauschen Ihre Reifen professionell aus, damit Sie schnell wieder losfahren können.",
+          "price": ""
+        },
+        {
+          "name": "Bremsen einstellen",
+          "description": "Wir stellen Ihre Bremsen präzise ein, um maximale Sicherheit während der Fahrt zu gewährleisten.",
+          "price": ""
+        }
+      ],
+      "rows": [],
+      "address": "",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "id": "preise",
+      "paragraphs": [],
+      "items": [],
+      "rows": [
+        {
+          "label": "Inspektion",
+          "value": "69 €"
+        },
+        {
+          "label": "Reifenwechsel",
+          "value": "15 €"
+        },
+        {
+          "label": "Bremsen einstellen",
+          "value": "20 €"
+        }
+      ],
+      "address": "",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "id": "zeiten",
+      "paragraphs": [],
+      "items": [],
+      "rows": [
+        {
+          "label": "Montag - Freitag",
+          "value": "10:00 - 18:00"
+        },
+        {
+          "label": "Samstag",
+          "value": "10:00 - 14:00"
+        },
+        {
+          "label": "Sonntag",
+          "value": "Geschlossen"
+        }
+      ],
+      "address": "",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "id": "kontakt",
+      "paragraphs": [],
+      "items": [],
+      "rows": [],
+      "address": "Bahrenfelder Straße 140, 22765 Hamburg",
+      "phone": "040 555 0177",
+      "email": ""
+    }
+  ]
+}
