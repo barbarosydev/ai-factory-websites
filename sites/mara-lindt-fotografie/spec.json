@@ -1,0 +1,65 @@
+{
+  "schema_version": "v1",
+  "site_slug": "mara-lindt-fotografie",
+  "operation": "create",
+  "category": "Photographer",
+  "language": "en",
+  "business_name": "Mara Lindt Fotografie",
+  "page_title": "Mara Lindt Fotografie — Portrait Photography in Cologne",
+  "tagline": "Capturing authentic portraits in Cologne.",
+  "theme": {
+    "primary_color": "#FFFFFF",
+    "background_color": "#1A1A1A",
+    "accent_color": "#B87333",
+    "heading_font": "serif",
+    "icon": "camera"
+  },
+  "navigation": [
+    {
+      "label": "Services",
+      "href": "#services"
+    },
+    {
+      "label": "About",
+      "href": "#about"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hero",
+      "heading": "Portrait Photography in Cologne",
+      "purpose": "Show the brand name Mara Lindt Fotografie and introduce the portrait photography services.",
+      "required_keywords": [
+        "Mara Lindt Fotografie"
+      ]
+    },
+    {
+      "id": "services",
+      "heading": "Portrait Sessions",
+      "purpose": "Show that a Portrait session is available for 180 €.",
+      "required_keywords": [
+        "Portrait session",
+        "180 €"
+      ]
+    },
+    {
+      "id": "about",
+      "heading": "About the Artist",
+      "purpose": "Tell the story of the photographer's approach to portraiture in Cologne.",
+      "required_keywords": []
+    },
+    {
+      "id": "contact",
+      "heading": "Contact",
+      "purpose": "Show the contact email hello@maralindt.example for inquiries.",
+      "required_keywords": [
+        "hello@maralindt.example"
+      ]
+    }
+  ],
+  "footer_text": "© Mara Lindt Fotografie"
+}

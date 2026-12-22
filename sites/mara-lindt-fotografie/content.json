@@ -1,0 +1,51 @@
+{
+  "sections": [
+    {
+      "id": "hero",
+      "paragraphs": [
+        "Mara Lindt Fotografie: Capturing authentic portraits in Cologne.",
+        "Discover the art of portraiture with Mara Lindt Fotografie."
+      ],
+      "items": [],
+      "rows": [],
+      "address": "",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "id": "services",
+      "paragraphs": [],
+      "items": [
+        {
+          "name": "Portrait Session",
+          "description": "A dedicated portrait session for a fee of 180 €.",
+          "price": "180 €"
+        }
+      ],
+      "rows": [],
+      "address": "",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "id": "about",
+      "paragraphs": [
+        "My approach focuses on capturing genuine emotions and the unique story within each person. I specialize in creating evocative portraits right here in Cologne."
+      ],
+      "items": [],
+      "rows": [],
+      "address": "",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "id": "contact",
+      "paragraphs": [],
+      "items": [],
+      "rows": [],
+      "address": "",
+      "phone": "",
+      "email": "hello@maralindt.example"
+    }
+  ]
+}
