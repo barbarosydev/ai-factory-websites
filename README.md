@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/barbarosydev/ai-factory-websites/actions/workflows/ci.yml/badge.svg)](https://github.com/barbarosydev/ai-factory-websites/actions/workflows/ci.yml)
 
-Small business websites that an AI software factory built from GitHub issues. Local language models write the texts, a template turns them into plain HTML and CSS, and every page has to pass the same browser checks before it is merged. The businesses are fictional.
+Small business websites that an AI software factory built from GitHub issues. Local language models write the texts, a template turns them into plain HTML and CSS, and every page has to pass the same browser checks before it is merged. The businesses are fictional and the issues are test requests.
 
 The factory itself lives in [`ai-software-factory`](https://github.com/barbarosydev/ai-software-factory). This repo holds its requests, its output and the checks that judge it.
 
@@ -38,7 +38,7 @@ The label of an issue is its state:
 | `factory:waiting` | The factory asked a question. A reply on the issue continues the work |
 | `factory:review` | The pull request is open, with screenshots and notes. Once a person approves it and the checks are green, the factory merges it |
 | `factory:rejected` | Closed with the reason |
-| `factory:failed` | No version passed the checks after three attempts |
+| `factory:failed` | No version passed the checks after three attempts, or an error stopped the work |
 
 The factory answers only its owner. Issues, replies and approvals from other accounts are ignored, because the repo is public.
 
@@ -48,9 +48,9 @@ The factory answers only its owner. Issues, replies and approvals from other acc
 
 - **Accessibility:** no axe-core violation of WCAG 2.1 A or AA, on desktop and phone.
 - **Layout:** nothing wider than the screen at 1280 and 375 pixels.
-- **Structure:** one `h1`, no skipped heading level, no duplicate id, visible keyboard focus, a phone menu that opens and closes.
+- **Structure:** one `h1`, no skipped heading level, no duplicate id, a `:focus-visible` style, a phone menu that opens and closes.
 - **Links and requests:** every anchor has a target, and the page loads nothing from another host.
-- **Content:** navigation, sections and footer match the site's `spec.json`, with no placeholder text and no instructions copied from the prompt.
+- **Content:** navigation, sections and footer match the site's `spec.json`, with no placeholder text and no section purpose from `spec.json` copied into the page.
 
 These checks cannot tell whether an opening hour is right. That is why a person approves every page.
 
@@ -65,7 +65,7 @@ These checks cannot tell whether an opening hour is right. That is why a person 
 
 ## Run it
 
-[docs/prerequisites.md](docs/prerequisites.md) has the one-time setup. Then:
+[docs/prerequisites.md](docs/prerequisites.md) has the one-time setup. If your shell does not find `task`, run `eval "$(mise activate zsh)"` first. Then:
 
 ```bash
 task preview -- --open                     # browse all sites
