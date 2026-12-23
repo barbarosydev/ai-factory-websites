@@ -1,0 +1,90 @@
+{
+  "sections": [
+    {
+      "id": "hero",
+      "paragraphs": [
+        "Welcome to Harbour Lane Records, your destination for second-hand vinyl in Bristol.",
+        "We are passionate about curating the best selection of used LPs and singles for vinyl lovers."
+      ],
+      "items": [],
+      "rows": [],
+      "address": "",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "id": "catalog",
+      "paragraphs": [
+        "We actively buy and sell vinyl to keep our collection fresh and diverse."
+      ],
+      "items": [
+        {
+          "name": "Vinyl Singles",
+          "description": "Grab affordable singles starting from just £3 for your collection.",
+          "price": "from £3"
+        },
+        {
+          "name": "Used Albums",
+          "description": "Explore our selection of used albums, with prices starting from £8.",
+          "price": "from £8"
+        }
+      ],
+      "rows": [],
+      "address": "",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "id": "events",
+      "paragraphs": [
+        "Join us for a monthly musical experience dedicated to the finer things in sound."
+      ],
+      "items": [],
+      "rows": [
+        {
+          "label": "Listening Evening",
+          "value": "Last Thursday of the month at 20:00 - Free Entry"
+        }
+      ],
+      "address": "",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "id": "visit",
+      "paragraphs": [
+        "Find our physical location and get in touch with the team."
+      ],
+      "items": [],
+      "rows": [
+        {
+          "label": "Wednesday",
+          "value": "11:00 to 19:00"
+        },
+        {
+          "label": "Thursday",
+          "value": "11:00 to 19:00"
+        },
+        {
+          "label": "Friday",
+          "value": "11:00 to 19:00"
+        },
+        {
+          "label": "Saturday",
+          "value": "11:00 to 19:00"
+        },
+        {
+          "label": "Sunday",
+          "value": "12:00 to 16:00"
+        },
+        {
+          "label": "Monday",
+          "value": "Closed"
+        }
+      ],
+      "address": "14 Harbour Lane, Bristol BS1 4RN",
+      "phone": "0117 496 0135",
+      "email": ""
+    }
+  ]
+}

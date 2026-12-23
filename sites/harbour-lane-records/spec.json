@@ -1,0 +1,68 @@
+{
+  "schema_version": "v1",
+  "site_slug": "harbour-lane-records",
+  "operation": "create",
+  "category": "Record Store",
+  "language": "en",
+  "business_name": "Harbour Lane Records",
+  "page_title": "Harbour Lane Records — Second-hand Vinyl in Bristol",
+  "tagline": "Curated second-hand vinyl, listening evenings, and local vibes.",
+  "theme": {
+    "primary_color": "#FFFFFF",
+    "background_color": "#1A1A1A",
+    "accent_color": "#B87333",
+    "heading_font": "serif",
+    "icon": "shop"
+  },
+  "navigation": [
+    {
+      "label": "Catalog",
+      "href": "#catalog"
+    },
+    {
+      "label": "Events",
+      "href": "#events"
+    },
+    {
+      "label": "Visit",
+      "href": "#visit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hero",
+      "heading": "Harbour Lane Records",
+      "purpose": "Welcome visitors to the Bristol-based second-hand record shop. Highlight the buying and selling of vinyl.",
+      "required_keywords": [
+        "Harbour Lane Records"
+      ]
+    },
+    {
+      "id": "catalog",
+      "heading": "Our Collection",
+      "purpose": "Show that singles start from £3 and albums from £8. Mention that we buy and sell vinyl.",
+      "required_keywords": [
+        "singles",
+        "albums"
+      ]
+    },
+    {
+      "id": "events",
+      "heading": "Listening Evenings",
+      "purpose": "Tell customers about the monthly listening evening held on the last Thursday of the month at 20:00 with free entry.",
+      "required_keywords": [
+        "free entry"
+      ]
+    },
+    {
+      "id": "visit",
+      "heading": "Visit Us",
+      "purpose": "Show the address 14 Harbour Lane, Bristol BS1 4RN, the phone number 0117 496 0135, and the opening hours: Wednesday to Saturday 11 to 19, Sunday 12 to 16.",
+      "required_keywords": [
+        "14 Harbour Lane",
+        "0117 496 0135"
+      ]
+    }
+  ],
+  "footer_text": "© Harbour Lane Records"
+}
