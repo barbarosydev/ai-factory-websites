@@ -1,0 +1,95 @@
+{
+  "sections": [
+    {
+      "id": "hero",
+      "paragraphs": [
+        "Goldschmiede Lindenhof – Ihr Experte für Trauringe, Reparaturen und Umarbeitungen in Erfurt.",
+        "Wir pflegen die traditionelle Goldschmiedekunst in Erfurt und bieten Ihnen individuelle Lösungen für Ihre Schmuckstücke."
+      ],
+      "items": [],
+      "rows": [],
+      "address": "",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "id": "services",
+      "paragraphs": [],
+      "items": [
+        {
+          "name": "Trauringe",
+          "description": "Gestaltung und Fertigung von einzigartigen Trauringen für Ihren besonderen Tag in Erfurt.",
+          "price": ""
+        },
+        {
+          "name": "Reparaturen",
+          "description": "Wir kümmern uns um die fachgerechte Instandsetzung Ihrer wertvollen Schmuckstücke.",
+          "price": ""
+        },
+        {
+          "name": "Umarbeitungen",
+          "description": "Individuelle Anpassungen und Umformungen Ihrer bestehenden Goldschmuckstücke.",
+          "price": ""
+        }
+      ],
+      "rows": [],
+      "address": "",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "id": "prices",
+      "paragraphs": [],
+      "items": [
+        {
+          "name": "Ringgröße ändern",
+          "description": "Professionelle Anpassung Ihrer Ringe gegen Gebühr von 35 Euro.",
+          "price": "35 €"
+        },
+        {
+          "name": "Kette löten",
+          "description": "Sicheres und dauerhaftes Löten Ihrer Ketten, Preis 20 Euro.",
+          "price": "20 €"
+        }
+      ],
+      "rows": [],
+      "address": "",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "id": "contact",
+      "paragraphs": [],
+      "items": [],
+      "rows": [
+        {
+          "label": "Dienstag",
+          "value": "10:00 bis 18:00"
+        },
+        {
+          "label": "Mittwoch",
+          "value": "10:00 bis 18:00"
+        },
+        {
+          "label": "Donnerstag",
+          "value": "10:00 bis 18:00"
+        },
+        {
+          "label": "Freitag",
+          "value": "10:00 bis 18:00"
+        },
+        {
+          "label": "Samstag",
+          "value": "10:00 bis 13:00"
+        },
+        {
+          "label": "Sonntag",
+          "value": "Geschlossen"
+        }
+      ],
+      "address": "Lindenweg 7, 99084 Erfurt",
+      "phone": "0361 555 0128",
+      "email": ""
+    }
+  ]
+}

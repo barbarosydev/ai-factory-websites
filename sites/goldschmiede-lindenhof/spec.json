@@ -1,0 +1,70 @@
+{
+  "schema_version": "v1",
+  "site_slug": "goldschmiede-lindenhof",
+  "operation": "create",
+  "category": "Jewelry",
+  "language": "de",
+  "business_name": "Goldschmiede Lindenhof",
+  "page_title": "Goldschmiede Lindenhof — Goldschmiede in Erfurt",
+  "tagline": "Ihr Experte für Trauringe, Reparaturen und Umarbeitungen in Erfurt.",
+  "theme": {
+    "primary_color": "#2D2D2D",
+    "background_color": "#F9F9F9",
+    "accent_color": "#D4AF37",
+    "heading_font": "serif",
+    "icon": "shop"
+  },
+  "navigation": [
+    {
+      "label": "Leistungen",
+      "href": "#services"
+    },
+    {
+      "label": "Preise",
+      "href": "#prices"
+    },
+    {
+      "label": "Kontakt",
+      "href": "#contact"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hero",
+      "heading": "Traditionelle Goldschmiedekunst in Erfurt",
+      "purpose": "Show the business name and introduce the services: Trauringe, Reparaturen und Umarbeitungen.",
+      "required_keywords": [
+        "Goldschmiede Lindenhof"
+      ]
+    },
+    {
+      "id": "services",
+      "heading": "Unsere Leistungen",
+      "purpose": "Tell about the repair and modification services, including ring resizing and chain soldering.",
+      "required_keywords": [
+        "Trauringe",
+        "Reparaturen",
+        "Umarbeitungen"
+      ]
+    },
+    {
+      "id": "prices",
+      "heading": "Preise",
+      "purpose": "Show the price for Ringgröße ändern (35 €) and Kette löten (20 €).",
+      "required_keywords": [
+        "Ringgröße ändern",
+        "Kette löten"
+      ]
+    },
+    {
+      "id": "contact",
+      "heading": "Kontakt & Öffnungszeiten",
+      "purpose": "Show the address Lindenweg 7, 99084 Erfurt, the phone number 0361 555 0128, and the opening hours: Dienstag bis Freitag 10 bis 18 Uhr, Samstag 10 bis 13 Uhr.",
+      "required_keywords": [
+        "Lindenweg 7",
+        "0361 555 0128"
+      ]
+    }
+  ],
+  "footer_text": "© Goldschmiede Lindenhof"
+}
