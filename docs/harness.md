@@ -1,6 +1,6 @@
 # AI Agent Harness
 
-`ai-factory-websites` includes a Day-0 AI Agent Harness matching the platform conventions across `ai-factory-infra` and `ai-factory`.
+The rules, permissions and hooks for coding agents that work on this repo. They follow the same conventions as [`ai-software-factory`](https://github.com/barbarosydev/ai-software-factory).
 
 | Piece | File | Purpose |
 | --- | --- | --- |

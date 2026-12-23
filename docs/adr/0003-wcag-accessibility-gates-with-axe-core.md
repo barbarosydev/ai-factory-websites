@@ -20,4 +20,4 @@ The 8-gate Playwright verification suite checked HTML5 landmarks, navigation, fo
 
 ## Consequences
 
-- Both local `task ci` and `ai-factory`'s `RunTesterAgentActivity` automatically enforce WCAG 2.1 AA accessibility and 4.5:1 text contrast on every generated or modified site.
+- Both local `task ci` and the factory's `check_site` activity enforce WCAG 2.1 AA accessibility and 4.5:1 text contrast on every generated or modified site.

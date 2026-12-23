@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Idempotently create or update the 7 factory:* workflow labels in GitHub.
+# Idempotently create or update the 6 factory:* workflow labels in GitHub.
 set -euo pipefail
 
 # shellcheck source=scripts/lib/common.sh
@@ -8,13 +8,12 @@ cd "$REPO_ROOT"
 require_cmd gh
 
 labels=(
-  "factory:ready|0E8A16|Eligible for intake into the AI Software Factory queue"
-  "factory:running|1D76DB|Currently running inside Temporal IssueFactoryWorkflow"
-  "factory:waiting|FBCA04|Paused in Temporal awaiting human clarification comment"
-  "factory:review|5319E7|Verification passed; PR is open awaiting human merge"
-  "factory:done|0E8A16|Factory pull request merged and issue completed"
-  "factory:failed|D93F0B|Verification failed after bounded repair attempts"
-  "factory:rejected|D4C5F9|Request rejected cleanly as outside factory v1 scope"
+  "factory:ready|0E8A16|Waiting for the factory to pick it up"
+  "factory:running|1D76DB|The factory is building"
+  "factory:waiting|FBCA04|The factory asked a question; reply to continue"
+  "factory:review|5319E7|Pull request open; approve it and the factory merges it"
+  "factory:failed|D93F0B|No version passed the checks after three attempts"
+  "factory:rejected|D4C5F9|Closed: the factory cannot build this"
 )
 
 for entry in "${labels[@]}"; do

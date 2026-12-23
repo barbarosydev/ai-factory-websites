@@ -9,7 +9,7 @@
 | `task ci` | Run `task lint`, `task test`, and `gitleaks` secret scan |
 | `task preview` | Serve the interactive Showcase Portal (default) or `sites/<SITE_SLUG>/` locally (`-- --open` launches browser) |
 | `task portal` | Build the static Showcase Portal bundle in `dist/` from `sites/*/spec.json` |
-| `task setup:labels` | Create or update all 7 `factory:*` labels on GitHub using `gh` |
+| `task setup:labels` | Create or update all 6 `factory:*` labels on GitHub using `gh` |
 
 ## Verifying a Site Locally
 

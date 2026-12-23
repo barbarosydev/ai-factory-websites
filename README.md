@@ -1,91 +1,78 @@
 # ai-factory-websites
 
 [![CI](https://github.com/barbarosydev/ai-factory-websites/actions/workflows/ci.yml/badge.svg)](https://github.com/barbarosydev/ai-factory-websites/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Playwright](https://img.shields.io/badge/Playwright-11_Gates-2EAD33)](tests/site.spec.mjs)
-[![WCAG 2.1 AA](https://img.shields.io/badge/Accessibility-axe--core_WCAG_2.1_AA-005A9C)](docs/adr/0003-wcag-accessibility-gates-with-axe-core.md)
 
-Static single-page websites generated, verified, and maintained autonomously by [`ai-factory`](https://github.com/barbarosydev/ai-factory) on local Apple Silicon models.
+Small business websites that an AI software factory built from GitHub issues. Local language models write the texts, a template turns them into plain HTML and CSS, and every page has to pass the same browser checks before it is merged. The businesses are fictional.
 
-## How a User Interacts With the Factory
+The factory itself lives in [`ai-software-factory`](https://github.com/barbarosydev/ai-software-factory). This repo holds its requests, its output and the checks that judge it.
 
-1. **Submit a Request**: Open either GitHub Issue Form in [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE/config.yml):
-   - **[Create a New Website](.github/ISSUE_TEMPLATE/01-new-website.yml)**
-   - **[Modify an Existing Website](.github/ISSUE_TEMPLATE/02-modify-website.yml)**
-   - Issues created from either form automatically carry `factory:ready` (only explicitly eligible issues enter the single-issue FIFO queue).
-2. **Track Progress via Labels**:
+| [Harbour Lane Records](sites/harbour-lane-records/index.html) | [Goldschmiede Lindenhof](sites/goldschmiede-lindenhof/index.html) |
+| --- | --- |
+| ![Dark page of a record shop in Bristol](sites/harbour-lane-records/evidence/desktop.png) | ![Light page of a goldsmith in Erfurt](sites/goldschmiede-lindenhof/evidence/desktop.png) |
+
+## Sites
+
+| Site | Language | Asked for in | Changed in |
+| --- | --- | --- | --- |
+| [Harbour Lane Records](sites/harbour-lane-records/), record shop | English | [#41](https://github.com/barbarosydev/ai-factory-websites/issues/41) | |
+| [Polly's Paws](sites/pollys-paws/), dog groomer | English | [#42](https://github.com/barbarosydev/ai-factory-websites/issues/42) | |
+| [Goldschmiede Lindenhof](sites/goldschmiede-lindenhof/), goldsmith | German | [#46](https://github.com/barbarosydev/ai-factory-websites/issues/46) | [#54](https://github.com/barbarosydev/ai-factory-websites/issues/54) |
+| [Yogaraum Isarufer](sites/yogaraum-isarufer/), yoga studio | German | [#40](https://github.com/barbarosydev/ai-factory-websites/issues/40) | |
+| [Kaffeekultur Berlin](sites/kaffeekultur-berlin/), coffee shop | English | [#5](https://github.com/barbarosydev/ai-factory-websites/issues/5) | [#9](https://github.com/barbarosydev/ai-factory-websites/issues/9), [#17](https://github.com/barbarosydev/ai-factory-websites/issues/17), [#44](https://github.com/barbarosydev/ai-factory-websites/issues/44) |
+| [Konditorei Flora Berlin](sites/konditorei-flora-berlin/), bakery | English | [#7](https://github.com/barbarosydev/ai-factory-websites/issues/7) | [#24](https://github.com/barbarosydev/ai-factory-websites/issues/24) |
+| [Buchhandlung Morgenrot](sites/buchhandlung-morgenrot/), bookshop | English | [#15](https://github.com/barbarosydev/ai-factory-websites/issues/15) | [#26](https://github.com/barbarosydev/ai-factory-websites/issues/26) |
+| [Kiezgarten Kaffee](sites/kiezgarten-kaffee/), coffee shop | English | [#22](https://github.com/barbarosydev/ai-factory-websites/issues/22) | |
+
+An earlier version of the factory built the last four. [Pull request 32](https://github.com/barbarosydev/ai-factory-websites/pull/32) moved them to the current page template.
+
+The issues also show what the factory does with requests it cannot take. It [asked back](https://github.com/barbarosydev/ai-factory-websites/issues/42) when one said only "a nice website for my business", and turned down an [online shop](https://github.com/barbarosydev/ai-factory-websites/issues/36) and [live delivery tracking](https://github.com/barbarosydev/ai-factory-websites/issues/43).
+
+## How a request moves
+
+The label of an issue is its state:
 
 | Label | Meaning |
 | --- | --- |
-| `factory:ready` | Queued for the factory's FIFO poller |
-| `factory:running` | Actively executing in an isolated `.worktrees/issue-<N>/` worktree |
-| `factory:waiting` | Paused in Temporal waiting for a human clarification comment |
-| `factory:review` | Built and Playwright-verified; approve the PR and the factory merges it when the checks are green |
-| `factory:rejected` | Closed with the reason: the factory cannot build it, or the site to change does not exist |
-| `factory:failed` | Exhausted 3 bounded repair attempts; failure snapshot archived locally |
+| `factory:ready` | Waiting for the factory, which looks every 30 seconds |
+| `factory:running` | A build is running |
+| `factory:waiting` | The factory asked a question. A reply on the issue continues the work |
+| `factory:review` | The pull request is open, with screenshots and notes. Once a person approves it and the checks are green, the factory merges it |
+| `factory:rejected` | Closed with the reason |
+| `factory:failed` | No version passed the checks after three attempts |
 
-3. **Review or Answer**: Reply to any `factory:waiting` comment to resume the workflow within ~15s, or inspect inline desktop (`1280x800`) and mobile (`375x812`) screenshots attached to every opened PR. See the full [User & Operator Journey](https://github.com/barbarosydev/ai-factory/blob/main/docs/user-journey.md) in `ai-factory`.
+The factory answers only its owner. Issues, replies and approvals from other accounts are ignored, because the repo is public.
 
-## 11 Deterministic Quality Gates
+## The checks
 
-Every generated or modified site under `sites/<slug>/` must pass all 11 independent Playwright gates ([`site.spec.mjs`](tests/site.spec.mjs)) before a PR is opened or merged:
+[`tests/site.spec.mjs`](tests/site.spec.mjs) opens each page in Chromium with Playwright. The factory runs it while it builds, and CI runs it again for every site.
 
-- **Static & Zero-External-Network**: Plain HTML5/CSS/vanilla JS with zero per-site `package.json`, strict same-origin network allowlist, zero HTTP 4xx/5xx or broken images, and static external-URL scanning.
-- **Responsive Layout & Overflow**: Zero horizontal or child-element overflow across `<header>`, `<main>`, and `<footer>` at desktop (`1280x800`) and mobile (`375x812`), plus sticky-header overflow sanity.
-- **Accessibility (WCAG 2.1 AA, Desktop + Mobile)**: Zero `@axe-core/playwright` violations **and** zero `equalRatio` invisible-text contrast failures across both desktop and mobile viewports.
-- **Interactive Navigation & Semantics**: Single `<h1>`, zero duplicate IDs, valid heading hierarchy, `:focus-visible` keyboard styles, and live mobile drawer toggle (`aria-expanded`) verification.
-- **Copy Authenticity & `spec.json` Contract**: Navigation labels, semantic elements, and footer match `spec.json`, with `STRICT_COPY=1` enabled by default to catch prompt leaks, placeholder stubs, and dead `href="#"` links.
-- **Visual Evidence**: Fresh `evidence/desktop.png` and `evidence/mobile.png` screenshots verified per run.
+- **Accessibility:** no axe-core violation of WCAG 2.1 A or AA, on desktop and phone.
+- **Layout:** nothing wider than the screen at 1280 and 375 pixels.
+- **Structure:** one `h1`, no skipped heading level, no duplicate id, visible keyboard focus, a phone menu that opens and closes.
+- **Links and requests:** every anchor has a target, and the page loads nothing from another host.
+- **Content:** navigation, sections and footer match the site's `spec.json`, with no placeholder text and no instructions copied from the prompt.
 
-## Sites Catalog
+These checks cannot tell whether an opening hour is right. That is why a person approves every page.
 
-| Slug | Category | Status | Source |
-| --- | --- | --- | --- |
-| [`_template`](sites/_template/index.html) | Reference template | Active | Baseline for Playwright navigation, footer, layout, WCAG AA, and strict-copy gates |
-| [`buchhandlung-morgenrot`](sites/buchhandlung-morgenrot/index.html) | Local Store | Active | Built via Issue #15 -> PR #16; updated via [Issue #26](https://github.com/barbarosydev/ai-factory-websites/issues/26) -> PR #27 |
-| [`kaffeekultur-berlin`](sites/kaffeekultur-berlin/index.html) | Coffee Shop | Active | Built via [Issue #5](https://github.com/barbarosydev/ai-factory-websites/issues/5) -> PR #6; updated via PR #10 & PR #28 |
-| [`kiezgarten-kaffee`](sites/kiezgarten-kaffee/index.html) | Coffee Shop | Active | Built via [Issue #22](https://github.com/barbarosydev/ai-factory-websites/issues/22) -> PR #23; WCAG refresh in PR #28 |
-| [`konditorei-flora-berlin`](sites/konditorei-flora-berlin/index.html) | Bakery / Patisserie | Active | Resumed from `factory:waiting` via [Issue #7](https://github.com/barbarosydev/ai-factory-websites/issues/7) -> PR #8; refreshed in PR #28 |
+## Each site folder
 
-### Showcase Previews (`1280x800` Verified Evidence)
-
-| Buchhandlung Morgenrot | Kaffeekultur Berlin |
+| File | What it is |
 | --- | --- |
-| ![Buchhandlung Morgenrot desktop](sites/buchhandlung-morgenrot/evidence/desktop.png) | ![Kaffeekultur Berlin desktop](sites/kaffeekultur-berlin/evidence/desktop.png) |
-| **Kiezgarten Kaffee** | **Konditorei Flora Berlin** |
-| ![Kiezgarten Kaffee desktop](sites/kiezgarten-kaffee/evidence/desktop.png) | ![Konditorei Flora Berlin desktop](sites/konditorei-flora-berlin/evidence/desktop.png) |
+| `spec.json` | What the PM agent decided: sections, navigation, colors |
+| `content.json` | The texts. A later change edits these |
+| `index.html`, `styles.css`, `script.js` | The page, without a framework or build step |
+| `evidence/` | Screenshots from the checks |
 
-## Local Verification & Preview
+## Run it
 
-See [docs/prerequisites.md](docs/prerequisites.md), [docs/runbook.md](docs/runbook.md), and [docs/harness.md](docs/harness.md). From a fresh clone:
-
-```bash
-brew bundle --no-upgrade
-mise install
-npm ci
-npx playwright install chromium
-pre-commit install
-```
+[docs/prerequisites.md](docs/prerequisites.md) has the one-time setup. Then:
 
 ```bash
-# Launch the interactive Showcase Portal & Desktop/Tablet/Mobile Studio
-task preview -- --open
-
-# Preview a single site directly in your browser
-SITE_SLUG=kaffeekultur-berlin task preview -- --open
-
-# Build the static Showcase Portal bundle in dist/
-task portal
-
-# Verify a single site across all 11 Playwright + axe-core WCAG gates
-SITE_SLUG=kaffeekultur-berlin task test
-
-# Run all linters, policies, hook tests, 11 Playwright gates across all sites, and secret scan
-ALL_SITES=1 task ci
+task preview -- --open                     # browse all sites
+SITE_SLUG=pollys-paws task test            # check one site
+ALL_SITES=1 task ci                        # everything CI runs
 ```
 
-## Architecture Decisions
+More in the [runbook](docs/runbook.md) and the [decision records](docs/adr/README.md).
 
-- [0001. Vanilla static stack and shared Playwright harness](docs/adr/0001-vanilla-static-stack-and-shared-playwright-harness.md)
-- [0002. Public repository governance, `/sites/` loopback isolation, and read-only Playwright verification](docs/adr/0002-public-repo-governance-and-readonly-verification.md)
-- [0003. WCAG accessibility gates with `@axe-core/playwright`](docs/adr/0003-wcag-accessibility-gates-with-axe-core.md)
+[MIT](LICENSE)
