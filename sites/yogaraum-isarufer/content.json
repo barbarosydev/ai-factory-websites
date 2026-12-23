@@ -1,0 +1,84 @@
+{
+  "sections": [
+    {
+      "id": "hero",
+      "paragraphs": [
+        "Willkommen bei Yogaraum Isarufer. Wir bieten eine authentische Yoga-Praxis im Herzen von München.",
+        "Entdecken Sie unsere vielfältigen Kursangebote und finden Sie Ihren inneren Frieden."
+      ],
+      "items": [],
+      "rows": [],
+      "address": "",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "id": "menu",
+      "paragraphs": [
+        "Unsere Kurse umfassen Hatha, Vinyasa und Yin Yoga."
+      ],
+      "items": [
+        {
+          "name": "Einzelstunde",
+          "description": "Eine einzelne Yoga-Einheit. Preis: 18 €.",
+          "price": "18 €"
+        },
+        {
+          "name": "Zehnerkarte",
+          "description": "Ein Paket mit zehn Stunden. Preis: 150 €.",
+          "price": "150 €"
+        },
+        {
+          "name": "Probestunde",
+          "description": "Eine erste Probelektion. Preis: 10 €.",
+          "price": "10 €"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Hatha",
+          "value": "Montag 18:00 bis 19:15"
+        },
+        {
+          "label": "Vinyasa",
+          "value": "Mittwoch 19:30 bis 20:45"
+        },
+        {
+          "label": "Yin",
+          "value": "Sonntag 10:00 bis 11:30"
+        }
+      ],
+      "address": "",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "id": "about",
+      "paragraphs": [
+        "Die Kursleitung obliegt Hanna Vogt. Sie unterrichtet mit Leidenschaft und Erfahrung seit 2012."
+      ],
+      "items": [
+        {
+          "name": "Lehrerin",
+          "description": "Hanna Vogt unterrichtet seit 2012 und bringt viel Erfahrung mit.",
+          "price": ""
+        }
+      ],
+      "rows": [],
+      "address": "",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "id": "contact",
+      "paragraphs": [
+        "Besuchen Sie uns in unserer Praxis. Wir freuen uns auf Ihren Besuch."
+      ],
+      "items": [],
+      "rows": [],
+      "address": "Wittelsbacherstraße 9, 80469 München",
+      "phone": "",
+      "email": "hallo@yogaraum-isarufer.example"
+    }
+  ]
+}

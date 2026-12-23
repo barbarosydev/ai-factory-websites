@@ -1,0 +1,69 @@
+{
+  "schema_version": "v1",
+  "site_slug": "yogaraum-isarufer",
+  "operation": "create",
+  "category": "Yoga Studio",
+  "language": "de",
+  "business_name": "Yogaraum Isarufer",
+  "page_title": "Yogaraum Isarufer — Yoga Studio in München",
+  "tagline": "Authentische Yoga-Praxis im Herzen von München.",
+  "theme": {
+    "primary_color": "#2F3E46",
+    "background_color": "#F8F9FA",
+    "accent_color": "#8A9A5B",
+    "heading_font": "sans-serif",
+    "icon": "health"
+  },
+  "navigation": [
+    {
+      "label": "Kurse",
+      "href": "#menu"
+    },
+    {
+      "label": "Über mich",
+      "href": "#about"
+    },
+    {
+      "label": "Kontakt",
+      "href": "#contact"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hero",
+      "heading": "Yoga im Yogaraum Isarufer",
+      "purpose": "Show the studio's focus on authentic yoga practice and lead to the course schedule.",
+      "required_keywords": [
+        "Yogaraum Isarufer"
+      ]
+    },
+    {
+      "id": "menu",
+      "heading": "Kursplan & Preise",
+      "purpose": "Show the schedule: Hatha Montag 18:00 bis 19:15, Vinyasa Mittwoch 19:30 bis 20:45, Yin Sonntag 10:00 bis 11:30. Show prices: Einzelstunde 18 €, Zehnerkarte 150 €, Probestunde 10 €.",
+      "required_keywords": [
+        "Hatha",
+        "Vinyasa",
+        "Yin"
+      ]
+    },
+    {
+      "id": "about",
+      "heading": "Über die Lehrerin",
+      "purpose": "Tell about Hanna Vogt, who has been teaching since 2012.",
+      "required_keywords": [
+        "Hanna Vogt"
+      ]
+    },
+    {
+      "id": "contact",
+      "heading": "Kontakt & Standort",
+      "purpose": "Show the address Wittelsbacherstraße 9, 80469 München and the email hallo@yogaraum-isarufer.example.",
+      "required_keywords": [
+        "Wittelsbacherstraße 9",
+        "80469 München"
+      ]
+    }
+  ],
+  "footer_text": "© Yogaraum Isarufer"
+}
