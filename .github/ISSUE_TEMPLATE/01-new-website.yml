@@ -9,7 +9,7 @@ body:
       value: |
         Describe the single-page static website you want the factory to build.
         - **Supported**: coffee shop, bakery, restaurant, barber, photographer, portfolio, consultancy, local store, event page.
-        - **Out of scope for v1**: login/auth, databases, payments/e-commerce, backend APIs.
+        - **Out of scope**: logins, databases, online shops and payments, more than one language on a page, photos, maps and other interactive elements.
         - **Lifecycle**: `factory:ready` -> `factory:running` -> optional `factory:waiting` (reply in a comment to resume) -> `factory:review` PR with Desktop & Mobile screenshots.
   - type: input
     id: site_slug
@@ -37,12 +37,11 @@ body:
   - type: dropdown
     id: language
     attributes:
-      label: Primary Website Language
+      label: Website Language
       description: Language used for visible copy and HTML `lang` attribute.
       options:
         - English
         - Deutsch (German)
-        - Bilingual (English + Deutsch)
       default: 0
   - type: dropdown
     id: visual_mood
@@ -67,13 +66,12 @@ body:
   - type: checkboxes
     id: sections_features
     attributes:
-      label: Desired Sections & Vanilla JS Interactions (optional)
+      label: Desired Sections (optional)
       options:
         - label: Menu / Services catalog with prices or descriptions
-        - label: Opening hours table (with client-side Open Now badge)
+        - label: Opening hours table
         - label: Upcoming events or workshops schedule
-        - label: Neighborhood location details + stylized inline SVG map
-        - label: Interactive FAQ accordion or category filter
+        - label: Address and contact details
   - type: textarea
     id: must_have_facts
     attributes:

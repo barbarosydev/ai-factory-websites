@@ -22,7 +22,7 @@ Static single-page websites generated, verified, and maintained autonomously by 
 | `factory:waiting` | Paused in Temporal waiting for a human clarification comment |
 | `factory:review` | Built and Playwright-verified; PR awaiting human merge (`review` mode) |
 | `factory:done` | Remote GitHub Actions passed and PR autonomously squash-merged (`auto` mode) |
-| `factory:rejected` | Cleanly rejected as outside v1 static single-page scope |
+| `factory:rejected` | Closed with the reason: the factory cannot build it, or the site to change does not exist |
 | `factory:failed` | Exhausted 3 bounded repair attempts; failure snapshot archived locally |
 
 3. **Review or Answer**: Reply to any `factory:waiting` comment to resume the workflow within ~15s, or inspect inline desktop (`1280x800`) and mobile (`375x812`) screenshots attached to every opened PR. See the full [User & Operator Journey](https://github.com/barbarosydev/ai-factory/blob/main/docs/user-journey.md) in `ai-factory`.
