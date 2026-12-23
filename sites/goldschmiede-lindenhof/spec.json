@@ -1,7 +1,7 @@
 {
   "schema_version": "v1",
   "site_slug": "goldschmiede-lindenhof",
-  "operation": "create",
+  "operation": "modify",
   "category": "Jewelry",
   "language": "de",
   "business_name": "Goldschmiede Lindenhof",
@@ -40,7 +40,7 @@
     {
       "id": "services",
       "heading": "Unsere Leistungen",
-      "purpose": "Tell about the repair and modification services, including ring resizing and chain soldering.",
+      "purpose": "Tell about the repair and modification services, including ring resizing.",
       "required_keywords": [
         "Trauringe",
         "Reparaturen",
@@ -50,10 +50,9 @@
     {
       "id": "prices",
       "heading": "Preise",
-      "purpose": "Show the price for Ringgröße ändern (35 €) and Kette löten (20 €).",
+      "purpose": "Show the price for Ringgröße ändern (39 €).",
       "required_keywords": [
-        "Ringgröße ändern",
-        "Kette löten"
+        "Ringgröße ändern"
       ]
     },
     {
