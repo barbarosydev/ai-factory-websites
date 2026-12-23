@@ -1,0 +1,67 @@
+{
+  "schema_version": "v1",
+  "site_slug": "pollys-paws",
+  "operation": "create",
+  "category": "Barber",
+  "language": "en",
+  "business_name": "Polly's Paws",
+  "page_title": "Polly's Paws — Professional Dog Grooming in Cambridge",
+  "tagline": "Quality grooming services for your furry friends.",
+  "theme": {
+    "primary_color": "#1E293B",
+    "background_color": "#F8FAFC",
+    "accent_color": "#3B82F6",
+    "heading_font": "sans-serif",
+    "icon": "shop"
+  },
+  "navigation": [
+    {
+      "label": "Services",
+      "href": "#services"
+    },
+    {
+      "label": "Hours",
+      "href": "#hours"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hero",
+      "heading": "Professional Dog Grooming",
+      "purpose": "Show the business name and a welcoming message for dog owners.",
+      "required_keywords": [
+        "Polly's Paws"
+      ]
+    },
+    {
+      "id": "services",
+      "heading": "Our Services",
+      "purpose": "Show full groom £45, bath and brush £25, and nail trim £10.",
+      "required_keywords": [
+        "full groom",
+        "bath and brush",
+        "nail trim"
+      ]
+    },
+    {
+      "id": "hours",
+      "heading": "Opening Hours",
+      "purpose": "Show opening hours Tuesday to Saturday, 9 to 17.",
+      "required_keywords": []
+    },
+    {
+      "id": "contact",
+      "heading": "Contact Us",
+      "purpose": "Show the address 22 Mill Road, Cambridge CB1 2AD and the phone number 01223 496 0142.",
+      "required_keywords": [
+        "22 Mill Road",
+        "01223 496 0142"
+      ]
+    }
+  ],
+  "footer_text": "© Polly's Paws"
+}

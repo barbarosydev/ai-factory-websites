@@ -1,0 +1,84 @@
+{
+  "sections": [
+    {
+      "id": "hero",
+      "paragraphs": [
+        "Welcome to Polly's Paws, your trusted partner for keeping your beloved companion looking their absolute best.",
+        "We provide dedicated care to ensure your dog is happy and healthy."
+      ],
+      "items": [],
+      "rows": [],
+      "address": "",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "id": "services",
+      "paragraphs": [],
+      "items": [
+        {
+          "name": "Full Groom",
+          "description": "A complete grooming service for a pampered pet, priced at £45.",
+          "price": "£45"
+        },
+        {
+          "name": "Bath and Brush",
+          "description": "A thorough cleaning service, perfect for maintaining hygiene, priced at £25.",
+          "price": "£25"
+        },
+        {
+          "name": "Nail Trim",
+          "description": "Professional nail trimming service to keep your dog's paws comfortable, priced at £10.",
+          "price": "£10"
+        }
+      ],
+      "rows": [],
+      "address": "",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "id": "hours",
+      "paragraphs": [],
+      "items": [],
+      "rows": [
+        {
+          "label": "Tuesday",
+          "value": "9:00 to 17:00"
+        },
+        {
+          "label": "Wednesday",
+          "value": "9:00 to 17:00"
+        },
+        {
+          "label": "Thursday",
+          "value": "9:00 to 17:00"
+        },
+        {
+          "label": "Friday",
+          "value": "9:00 to 17:00"
+        },
+        {
+          "label": "Saturday",
+          "value": "9:00 to 17:00"
+        },
+        {
+          "label": "Sunday",
+          "value": "Closed"
+        }
+      ],
+      "address": "",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "id": "contact",
+      "paragraphs": [],
+      "items": [],
+      "rows": [],
+      "address": "22 Mill Road, Cambridge CB1 2AD",
+      "phone": "01223 496 0142",
+      "email": ""
+    }
+  ]
+}
