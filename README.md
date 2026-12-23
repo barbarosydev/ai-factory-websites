@@ -20,8 +20,7 @@ Static single-page websites generated, verified, and maintained autonomously by 
 | `factory:ready` | Queued for the factory's FIFO poller |
 | `factory:running` | Actively executing in an isolated `.worktrees/issue-<N>/` worktree |
 | `factory:waiting` | Paused in Temporal waiting for a human clarification comment |
-| `factory:review` | Built and Playwright-verified; PR awaiting human merge (`review` mode) |
-| `factory:done` | Remote GitHub Actions passed and PR autonomously squash-merged (`auto` mode) |
+| `factory:review` | Built and Playwright-verified; approve the PR and the factory merges it when the checks are green |
 | `factory:rejected` | Closed with the reason: the factory cannot build it, or the site to change does not exist |
 | `factory:failed` | Exhausted 3 bounded repair attempts; failure snapshot archived locally |
 
