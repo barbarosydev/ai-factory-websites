@@ -130,7 +130,7 @@ export function renderPortalHTML(sites, { baseHref = '' } = {}) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI Software Factory — Verified Sites Showcase</title>
+  <title>Websites built by ai-software-factory</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F172A'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%2310B981'/%3E%3C/svg%3E">
   <style>
     :root {
@@ -373,9 +373,9 @@ export function renderPortalHTML(sites, { baseHref = '' } = {}) {
 <body>
   <header class="hero-bar">
     <div class="wrap">
-      <p class="eyebrow">AI Software Factory · Local Apple Silicon Multi-Agent Portfolio</p>
-      <h1>Autonomous Static Websites Showcase</h1>
-      <p class="subtitle">Every site below is plain semantic HTML5, modern CSS, and vanilla ES6 JS — zero external CDNs, verified across 11 Playwright &amp; WCAG 2.1 AA quality gates.</p>
+      <p class="eyebrow">ai-factory-websites</p>
+      <h1>Websites built from GitHub issues</h1>
+      <p class="subtitle">Local language models wrote the texts. Each page is plain HTML and CSS and passed the browser checks in this repo.</p>
     </div>
   </header>
 

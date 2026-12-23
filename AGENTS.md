@@ -1,6 +1,6 @@
 # ai-factory-websites
 
-Static single-page websites generated, verified, and maintained by the local AI Software Factory (`ai-factory`).
+Static single-page websites generated, verified, and maintained by [`ai-software-factory`](https://github.com/barbarosydev/ai-software-factory).
 
 ## Architecture
 
@@ -8,7 +8,7 @@ Static single-page websites generated, verified, and maintained by the local AI 
 - Every generated website uses plain semantic HTML5, modern CSS, and optional vanilla ES6 JavaScript (`index.html`, `styles.css`, optional `script.js`, `spec.json`, `content.json` (the texts a change starts from), `evidence/desktop.png`, `evidence/mobile.png`).
 - Shared root tooling only: `@playwright/test` and `@axe-core/playwright` are pinned once in root `package.json`. Individual sites under `sites/` never contain their own `package.json` or `node_modules/`.
 - GitHub Issues (`.github/ISSUE_TEMPLATE/`) and `factory:*` labels are the customer intake and human-in-the-loop interface.
-- `ai-factory` works exclusively in isolated git worktrees (`.worktrees/issue-<N>/` on branch `factory/issue-<N>`), never directly on `main`.
+- The factory commits through the GitHub API to a branch `factory/issue-<N>`, never directly to `main`.
 
 ## Commands
 
@@ -21,11 +21,11 @@ Use `task` for everything; logic lives in `scripts/`.
 | `task ci` | `task lint`, `task test`, and `gitleaks` secret scan (used by pre-commit and GitHub Actions) |
 | `task preview` | Serve the interactive Showcase Portal (default) or `sites/<SITE_SLUG>/` locally on loopback (`-- --open` launches browser) |
 | `task portal` | Build the static Showcase Portal bundle in `dist/` from `sites/*/spec.json` |
-| `task setup:labels` | Idempotently create/update the 7 `factory:*` GitHub labels via `gh` |
+| `task setup:labels` | Idempotently create/update the 6 `factory:*` GitHub labels via `gh` |
 
 ## Hard rules
 
-1. Never commit or push directly on `main`. Always work on a feature branch or `factory/issue-<N>` worktree and stop at an open PR.
+1. Never commit or push directly on `main`. Always work on a feature branch and stop at an open PR.
 2. Never add `package.json`, `node_modules/`, build bundlers, or external CDN dependencies inside `sites/<slug>/`.
 3. Never reference external URLs (CDNs, tracking scripts, external images) in site HTML/CSS/JS; Playwright Gate #3 rejects any outbound network request.
 4. No secrets in files, sites, commits, or PRs (`gitleaks` enforces this in pre-commit and CI).

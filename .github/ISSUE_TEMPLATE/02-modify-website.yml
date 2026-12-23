@@ -7,7 +7,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Update an existing website in `sites/`. Check the [Sites Catalog](https://github.com/barbarosydev/ai-factory-websites#sites-catalog) for exact slugs (`lowercase-kebab-case`).
+        Update an existing website in `sites/`. Check the [list of sites](https://github.com/barbarosydev/ai-factory-websites#sites) for exact slugs (`lowercase-kebab-case`).
         - **Lifecycle**: `factory:ready` -> `factory:running` -> `factory:review` PR with refreshed Desktop & Mobile screenshots.
         - A request for a site that does not exist is closed with an explanation.
   - type: input
