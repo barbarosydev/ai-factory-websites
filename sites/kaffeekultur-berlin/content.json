@@ -38,7 +38,7 @@
         {
           "name": "Flat White",
           "description": "Double ristretto folded into silky micro-foamed organic milk or barista oat milk.",
-          "price": "4.10 €"
+          "price": "4.40 €"
         },
         {
           "name": "Cardamom Bun",
@@ -65,6 +65,10 @@
         {
           "label": "Sat–Sun",
           "value": "10:00 – 17:00"
+        },
+        {
+          "label": "24 and 25 December",
+          "value": "Closed"
         }
       ],
       "address": "",
@@ -92,11 +96,6 @@
           "name": "Friday Jazz & Latte Art Night",
           "description": "Every Friday from 18:30: unwind with acoustic Jazz sets, espresso tonics, and interactive Latte Art pours.",
           "price": ""
-        },
-        {
-          "name": "Saturday Coffee Cupping Workshop",
-          "description": "Every Saturday, 11:00–12:30: taste four seasonal single-origin harvests side by side in our guided Cupping Workshop.",
-          "price": "15 EUR per guest"
         }
       ],
       "rows": [],

@@ -62,7 +62,7 @@
     {
       "id": "menu",
       "heading": "Signature Drinks & Pastries",
-      "purpose": "Highlight espresso classics, pour-over filters, and fresh daily pastries.",
+      "purpose": "Highlight espresso classics, pour-over filters, and fresh daily pastries. Update Flat White price to 4.40 €.",
       "required_keywords": [
         "Espresso",
         "Flat White",
@@ -72,7 +72,7 @@
     {
       "id": "hours",
       "heading": "Opening Hours",
-      "purpose": "Display the daily operating hours for the shop.",
+      "purpose": "Display the daily operating hours for the shop. Note that the shop is closed on 24 and 25 December.",
       "required_keywords": [
         "Mon–Fri",
         "Sat–Sun"
@@ -89,15 +89,12 @@
     },
     {
       "id": "events",
-      "heading": "Events & Workshops",
-      "purpose": "Promote the weekly Friday evening jazz and latte art tasting nights, and the Saturday Coffee Cupping Workshop (11:00–12:30, 15 EUR per guest). Reservations can be made at hello@kaffeekultur.example.",
+      "heading": "Events",
+      "purpose": "Promote the weekly Friday evening jazz and latte art tasting nights. Remove the Saturday Coffee Cupping Workshop.",
       "required_keywords": [
         "Friday",
         "Jazz",
-        "Latte Art",
-        "Saturday",
-        "Cupping Workshop",
-        "hello@kaffeekultur.example"
+        "Latte Art"
       ]
     },
     {
